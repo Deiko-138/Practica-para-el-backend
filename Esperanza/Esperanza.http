@@ -1,0 +1,6 @@
+@Esperanza_HostAddress = http://localhost:5037
+
+GET {{Esperanza_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
